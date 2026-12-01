@@ -1,0 +1,16 @@
+# Edit and run: systemctl reload teleproxy
+port = 44443
+stats_port = 8888
+http_stats = true
+user = "teleproxy"
+direct = true
+workers = 1
+
+[upstream]
+enabled = true
+protocol = "socks5"
+address = "100.64.0.3:1055"
+
+[[secret]]
+key = "391a52378b98a51802657261202a35b1"
+label = "default"
